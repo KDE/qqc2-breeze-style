@@ -41,12 +41,13 @@ T.BusyIndicator {
         implicitWidth: Kirigami.Units.gridUnit * 2
         implicitHeight: Kirigami.Units.gridUnit * 2
 
-        // We can't bind directly to opacity, as Animator won't update its value immediately.
+        // We can't bind directly to opacity, as the animation won't update its value immediately.
         visible: control.running || opacityAnimator.running
         opacity: control.running ? 1 : 0
         Behavior on opacity {
             enabled: Kirigami.Units.shortDuration > 0
-            OpacityAnimator {
+            // Not an OpacityAnimator. See QTBUG-126365
+            NumberAnimation {
                 id: opacityAnimator
                 duration: Kirigami.Units.shortDuration
                 easing.type: Easing.OutCubic
