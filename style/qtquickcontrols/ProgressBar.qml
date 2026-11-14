@@ -82,7 +82,7 @@ T.ProgressBar {
                 to: 0
                 duration: 3 * Kirigami.Units.veryLongDuration
                 loops: Animation.Infinite
-                running: true
+                running: indeterminateFill.visible
             }
         }
     }
