@@ -293,6 +293,10 @@ IconLabelLayout::IconLabelLayout(QQuickItem *parent)
 
 IconLabelLayout::~IconLabelLayout()
 {
+    Q_D(IconLabelLayout);
+
+    delete d->labelItem;
+    delete d->iconItem;
 }
 
 QQmlComponent *IconLabelLayout::iconComponent() const
