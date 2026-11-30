@@ -37,6 +37,7 @@ protected:
 private:
     friend class StyleSingleton;
     QPointer<QWindow> m_window;
+    QMetaObject::Connection m_activeConnection;
 };
 
 #endif // KIRIGAMIPLASMATHEME_H
