@@ -48,6 +48,7 @@ ecm_target_qml_sources(BreezeStyle SOURCES
     ScrollBar.qml
     ScrollIndicator.qml
     ScrollView.qml
+    SearchField.qml
     Slider.qml
     SpinBox.qml
     SplitView.qml
