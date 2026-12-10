@@ -57,10 +57,6 @@ target_link_libraries(BreezeImpl PRIVATE
     Qt6::Gui
     Qt6::Qml
     Qt6::Quick
-    Qt6::QuickControls2
-    Qt6::QuickTemplates2
-    KF6::ConfigCore
-    KF6::GuiAddons
 )
 
 ecm_finalize_qml_module(BreezeImpl EXPORT QQC2BreezeStyleTargets)
