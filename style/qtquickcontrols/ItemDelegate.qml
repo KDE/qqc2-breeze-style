@@ -43,7 +43,7 @@ T.ItemDelegate {
 
     contentItem: Impl.IconLabelContent {
         control: control
-        alignment: Qt.AlignLeft | Qt.AlignVCenter
+        alignment: control.display === T.AbstractButton.IconOnly || control.display === T.AbstractButton.TextUnderIcon ? Qt.AlignCenter : Qt.AlignLeft | Qt.AlignVCenter
         color: control.highlighted || control.down ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
         icon.color: color
     }
