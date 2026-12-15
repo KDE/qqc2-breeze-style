@@ -44,7 +44,7 @@ T.SwipeDelegate {
     contentItem:Impl.IconLabelContent {
         control: control
         text: control.text
-        alignment: Qt.AlignLeft | Qt.AlignVCenter
+        alignment: control.display === T.AbstractButton.IconOnly || control.display === T.AbstractButton.TextUnderIcon ? Qt.AlignCenter : Qt.AlignLeft | Qt.AlignVCenter
         //color: (control.pressed && !control.checked && !control.sectionDelegate) ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
     }
 
