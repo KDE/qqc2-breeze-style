@@ -27,12 +27,13 @@ T.BusyIndicator {
         /* Binding on `visible` implicitly takes care of `control.visible`,
          * `control.running` and `opacity > 0` at once.
          * Also, don't animate at all if the user has disabled animations,
-         * and don't animate when window is hidden (which somehow does not
+         * and don't animate when window is hidden or minimized (which somehow does not
          * affect items' visibility).
          */
         readonly property bool animationShouldBeRunning:
             visible
             && Window.visibility !== Window.Hidden
+            && Window.visibility !== Window.Minimized
             && Kirigami.Units.longDuration > 1
 
         /* implicitWidth and implicitHeight won't work unless they come

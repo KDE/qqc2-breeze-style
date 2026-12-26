@@ -83,6 +83,8 @@ T.ProgressBar {
                 duration: 3 * Kirigami.Units.veryLongDuration
                 loops: Animation.Infinite
                 running: indeterminateFill.visible
+                    && indeterminateFill.Window.visibility !== Window.Hidden
+                    && indeterminateFill.Window.visibility !== Window.Minimized
             }
         }
     }
